@@ -21,9 +21,9 @@ clean:
 	rm -Rf _freeze .quarto _book
 
 release:
-	gh release create v0.9.4 ./_book/final/*.pdf \
-		--title "Version 0.9.4" \
-		--notes "Separate pdf for covers and body of the book + some fixes" \
+	gh release create v1.0.0 ./_book/final/*.pdf \
+		--title "Version 1.0.0" \
+		--notes "Ready for printing" \
 		--prerelease
 
 release_with_contracts:
